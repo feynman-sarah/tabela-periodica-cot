@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+}
+
+body{
+    background-color: #e2e2e2;
+}
+
+table {
+
+    margin: auto;
+    margin-top: 50px;
+    width: 80vw;
+    height: 80vh;
+  }
+  
+  /* Células */
+td{
+    border: 1px solid rgb(197, 197, 197);
+    border-radius: 10px;
+    width: 75px;
+    height: 50px;
+}
+
+td:empty{
+    border: 0px;
+}
+
+.Ametal{
+    background-color: #9A1A2D;
+}
+
+.Gases_Nobres{
+    background-color: #BA4E5C;
+}
+
+.Metais_Alcalinos{
+    background-color: #D9828A;
+}
+
+.Metais_Alcalinoterrosos{
+    background-color: #DC6271;
+}
+
+.Semimetais{
+    background-color: #DF4257;
+}
+
+.Halogênios{
+    background-color: #B63B4D;
+}
+
+.Metais_Transição{
+    background-color: #8D3343;
+}
+
+.Outros_Metais{
+    background-color: #B32B39;
+}
+
+.Lantanídeos{
+    background-color: #D9222E;
+}
+
+.Actinídios{
+    background-color: #DC3641;
+}
+
+.numero{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 10px;
+}
+
+.simbolo{
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+
+.nome{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 10px;
+    text-align: center;
+}
+
+.n°atomico{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 10px;
+    text-align: center;
+}
+
+.legenda {
+    width: 71.7%;
+    margin-left: auto; 
+    margin-right: auto; 
+    margin-top: 45px;
+  }
+
+  h1 {
+    text-align: center;
+  }
